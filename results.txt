@@ -1,0 +1,2 @@
+pico.bin 90 tokens, duration MAE (frames) 1.222 aligned harmonic log amplitude MAE 1.33
+seed.bin 90 tokens, duration MAE (frames) 1.144 aligned harmonic log amplitude MAE 1.535
