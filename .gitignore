@@ -4,3 +4,7 @@ __pycache__/
 .DS_Store
 *.wav
 !comparison.wav
+!standalone.wav
+!hq.wav
+!Pico10K-English.wav
+!Pico10K-AB.wav
