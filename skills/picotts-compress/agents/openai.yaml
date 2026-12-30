@@ -1,0 +1,14 @@
+interface:
+  display_name: PicoTTS Compress
+  short_description: Compress standalone speech apps and verify model data
+  default_prompt: Use $picotts-compress to shrink my PicoTTS HTML and verify its model
+    data against the original.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
